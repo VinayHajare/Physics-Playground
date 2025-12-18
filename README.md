@@ -1,6 +1,6 @@
 ---
 title: FunctionGemma Physics Playground
-emoji: 🐢
+emoji: 🕹️
 colorFrom: pink
 colorTo: green
 sdk: static
