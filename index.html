@@ -4,7 +4,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FunctionGemma Physics Playground</title>
+  <title>Physics Playground</title>
+  <link rel="shortcut icon" href="https://cdn-uploads.huggingface.co/production/uploads/61b253b7ac5ecaae3d1efe0c/EGE2Dknlxt-AZZ9vOYc18.png" type="image/x-png">
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/poly-decomp@0.3.0/build/decomp.min.js"></script>
@@ -1184,7 +1185,7 @@
         try {
           tokenizer = await AutoTokenizer.from_pretrained(MODEL_ID);
           model = await AutoModelForCausalLM.from_pretrained(MODEL_ID, {
-            device: "webgpu",
+            device: "wasm",
             dtype: "q4",
           });
           document.getElementById("loading-overlay").classList.add("hidden");

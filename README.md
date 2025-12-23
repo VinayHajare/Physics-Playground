@@ -1,5 +1,5 @@
 ---
-title: FunctionGemma Physics Playground
+title: Physics Playground
 emoji: 🕹️
 colorFrom: pink
 colorTo: green
